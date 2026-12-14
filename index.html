@@ -1,52 +1,283 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Journeys privacy policy</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Journeys: gym plan, meals and habits in one daily list</title>
+<meta name="description" content="Journeys puts your gym plan, meals and habits into one list for the day. No account, no ads, no internet access. Coming soon on Google Play.">
+<meta property="og:title" content="Journeys: small steps, every day">
+<meta property="og:description" content="Gym plan, meals and habits in one daily list. Your data stays on your phone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://suhaan-bhandary.github.io/journeys/">
+<meta property="og:image" content="https://suhaan-bhandary.github.io/journeys/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <style>
-:root{color-scheme:light dark}body{font:17px/1.55 -apple-system,system-ui,Roboto,sans-serif;max-width:680px;margin:0 auto;padding:32px 20px 64px;color:#1c1b1a;background:#fbfaf7}
-h1{font-size:30px;margin:0 0 8px}h2{font-size:20px;margin:32px 0 8px}a{color:#c2410c}li{margin:6px 0}
-@media (prefers-color-scheme:dark){body{color:#eceae6;background:#151413}a{color:#fb923c}}
-</style></head><body>
-<h1>Journeys privacy policy</h1>
-<p>Effective 13 December 2026.</p>
-<p>Journeys is a routine and habit tracker. It is built to keep your information on your phone. This page says what the app stores, where it goes, and what control you have.</p>
-<h2>The short version</h2>
-<ul>
-<li>There is no account, no server and no sign-in.</li>
-<li>The app makes no network requests. It has no analytics, no advertising and no crash-reporting software.</li>
-<li>Your information leaves your phone only through your phone's own backup, or when you choose to export or share something.</li>
-</ul>
-<h2>What the app stores</h2>
-<p>Everything you enter: your journeys and routines, the tasks you tick, numbers you log (for example weight or steps), weekly check-ins, notes, and photos you add with captions. It also stores your settings, such as theme, reminders and units.</p>
-<p>All of this is kept in the app's private storage on your phone. Other apps cannot read it. If you add the Journeys widget to your home screen, the names of today's tasks show there, to anyone who can see your screen.</p>
-<h2>Permissions</h2>
-<ul>
-<li><strong>Camera</strong> (optional): only when you take a photo for a journey's memory lane. Photos you pick from your library go through the system photo picker, so the app sees only the photos you choose.</li>
-<li><strong>Notifications</strong> (optional): only when you turn reminders on. Reminders are scheduled on the phone; nothing is sent to a server.</li>
-<li><strong>Vibration</strong>: for the light tap when you tick something off. You can turn it off in Settings › Appearance.</li>
-</ul>
-<p>The app does not ask for location, contacts, microphone, or internet access.</p>
-<h2>When information leaves your phone</h2>
-<ol>
-<li><strong>Your phone's backup.</strong> On Android, if backup is on in your phone's settings, Android may include the app's data in your backup to your Google account. On iPhone, the same applies to iCloud or computer backups. This backup is run by your phone and by Google or Apple under their own privacy policies; Journeys does not see or control it. You can turn backup off in your phone's settings.</li>
-<li><strong>Export.</strong> When you export, the app makes a file with the plan and history you chose, and photos if you include them. You choose where the file goes with your phone's share sheet.</li>
-<li><strong>Build a plan with AI.</strong> The app gives you a prompt to copy into Claude or another AI, and reads the reply you paste back. The prompt holds only the words you type for it; your journeys and logs are not in it. The app itself contacts no AI service. "Import with AI" works the same way: you choose what data to give the AI, and the app only reads the reply you bring back.</li>
-<li><strong>Share with Claude.</strong> This makes a file with your plan and history (photo dates and captions, but not the photos themselves) and opens the share sheet so you can send it to the Claude app or another chat. "Share summary" sends plain numbers per week and your notes the same way. What happens to the file after that is governed by the service you send it to.</li>
-</ol>
-<p>Nothing is sent anywhere unless you take one of these steps or your phone's backup is on.</p>
-<h2>What we collect</h2>
-<p>Nothing. The developer receives no data from the app. If Google Play shows us crash reports, they come from Google's own reporting on your phone, if you allow it in your phone's settings, and they do not contain your entries.</p>
-<h2>Deleting your information</h2>
-<ul>
-<li>Remove a journey, photo or profile in the app. Removed journeys stay in Settings › Data for 30 days so you can bring them back; after 30 days, removed journeys, photos and profiles are deleted from the phone for good.</li>
-<li>Uninstalling the app deletes everything stored by it on the phone.</li>
-<li>Copies you exported or shared, and your phone's backups, are yours to delete where you keep them.</li>
-</ul>
-<h2>Health information</h2>
-<p>Journeys shows the plan you set and the numbers you log. It does not give medical, nutrition or training advice. The included templates are example plans; check them with a qualified professional before relying on them.</p>
-<h2>Children</h2>
-<p>Journeys is not directed at children under 13.</p>
-<h2>Changes to this policy</h2>
-<p>If this policy changes, the new version will be posted at the same address with a new effective date.</p>
-<h2>Contact</h2>
-<p>Questions about privacy: <a href="mailto:suhaanbhandary1@gmail.com">suhaanbhandary1@gmail.com</a></p>
-</body></html>
+:root{
+  color-scheme:light dark;
+  --bg:#FBFAF8;--surface2:#F2F0EC;--border:#E9E6E1;--text:#1F1D1A;--text2:#5C5852;--accent-text:#C2410C;
+  --sky:#2463EB;--sky-ring:#3B78F5;--sun:#FFC22E;--sun-ring:#FFD25E;--night:#3F2FC0;--night-ring:#4D3DD0;--field:#0B7F76;--field-ring:#12948A;
+}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--surface2:#272523;--border:#32302D;--text:#F3F1EE;--text2:#B5B0A8;--accent-text:#FF9A62}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text",Roboto,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2{font-weight:700;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(42px,6vw,72px)}h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:20px;line-height:1.3;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid #FFD34D;outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* A scene: flat colour, two soft rings, and a hill in the page colour at the foot, as in the app. */
+.scene{position:relative;overflow:hidden;color:var(--fg);background:var(--sc);transition:background-color .5s,color .5s}
+.scene::before,.scene::after{content:"";position:absolute;border-radius:50%;background:var(--ring);left:var(--rx,72%);top:var(--ry,46%);transform:translate(-50%,-50%);transition:background-color .5s;pointer-events:none}
+.scene::before{width:1080px;height:1080px;opacity:.42}.scene::after{width:720px;height:720px;opacity:.6}
+.scene>*{position:relative;z-index:2}
+.scene .hill{position:absolute;left:50%;bottom:-1px;width:max(130vw,900px);height:90px;transform:translateX(-50%);background:var(--hill,var(--bg));border-radius:50% 50% 0 0/100% 100% 0 0;z-index:1}
+.sky{--sc:var(--sky);--ring:var(--sky-ring);--fg:#fff;--dim:#DBE6FF}
+.sun{--sc:var(--sun);--ring:var(--sun-ring);--fg:#1F1D1A;--dim:#5B4214}
+.night{--sc:var(--night);--ring:var(--night-ring);--fg:#fff;--dim:#D3CFFA}
+.field{--sc:var(--field);--ring:var(--field-ring);--fg:#fff;--dim:#CFF5EF}
+.lead{font-size:clamp(19px,2vw,22px);line-height:1.5;color:var(--dim);margin-top:20px;max-width:33em;transition:color .5s}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0}
+.brand{display:block;margin-left:-6px}
+.brand svg{width:186px;height:auto;display:block}
+.top nav{display:flex;gap:22px;font-size:16px}
+.top nav a{text-decoration:none;padding:8px 0}.top nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{padding-bottom:120px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-top:24px}
+.store{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:34px}
+.pill{background:#1F1D1A;color:#fff;text-decoration:none;border-radius:999px;padding:14px 24px;font-weight:600}
+.store strong{font-weight:600}
+.hint{margin-top:36px;color:var(--dim);font-size:16px;transition:color .5s}
+
+/* The small working copy of the Today screen. */
+.phone{width:min(330px,100%);margin:0 auto;border:11px solid #0F0E0D;border-radius:46px;overflow:hidden;background:#FBFAF8;color:#1F1D1A;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.phone .head{background:var(--sc);color:var(--fg);position:relative;overflow:hidden;height:262px;padding:24px 22px;transition:background-color .5s,color .5s}
+.phone .head::before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:var(--ring);left:50%;top:168px;transform:translate(-50%,-50%);transition:background-color .5s}
+.phone .head::after{content:"";position:absolute;left:-20%;width:140%;bottom:-34px;height:74px;background:#FBFAF8;border-radius:50% 50% 0 0/100% 100% 0 0}
+.phone .head>*{position:relative}
+.phone .day{font-weight:700;font-size:21px;letter-spacing:-.02em}
+.phone .count{font-size:14px;color:var(--dim);transition:color .5s}
+.tort{position:absolute!important;left:50%;bottom:18px;width:172px;margin-left:-82px;z-index:1;overflow:visible}
+.phone ul{padding:6px 20px 24px}
+.phone li+li{border-top:1px solid #E9E6E1}
+.phone label{display:flex;gap:13px;align-items:center;padding:11px 0;min-height:60px;cursor:pointer}
+.phone input{appearance:none;flex:none;width:24px;height:24px;margin:0;border:2px solid #857F77;border-radius:50%;cursor:pointer;transition:background-color .15s,border-color .15s}
+.phone input:checked{border-color:var(--c);background:var(--c) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.5 12.5l3.7 3.7 7.3-8'/%3E%3C/svg%3E") center/20px}
+.phone input:focus-visible{outline-color:#2463EB}
+.phone b{display:block;font-size:16px;font-weight:600;line-height:1.3}.phone small{font-size:13px;color:#5C5852;line-height:1.3;display:block}
+.phone input:checked+span b{font-weight:400;color:#5C5852}
+
+/* Screenshots: the phone's own status bar is cropped off. */
+.shot{border:10px solid #0F0E0D;border-radius:42px;overflow:hidden;background:#FBFAF8;box-shadow:0 20px 50px rgba(0,0,0,.2);aspect-ratio:1/2.02;width:100%;max-width:300px}
+.shot img{display:block;width:100%;margin-top:-13%}
+.shot.full img{margin-top:4%}
+
+section.page{padding:96px 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:56px}
+.steps p{color:var(--text2);margin:8px 0 28px;font-size:17px}
+.steps li{display:flex;flex-direction:column;justify-content:space-between}
+.steps .n{color:var(--accent-text);font-weight:700}
+.band{padding:96px 0 170px}
+.band .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.band ul{margin-top:26px}.band li{padding:13px 0;border-top:1px solid rgba(255,255,255,.28)}
+.pair{display:flex;justify-content:center}
+.pair .shot{width:56%;max-width:270px;flex:none}
+.pair .shot:first-child{transform:rotate(-3deg);z-index:1}
+.pair .shot:last-child{transform:rotate(5deg) translateY(46px);margin-left:-13%}
+.more{display:grid;grid-template-columns:repeat(2,1fr);gap:0 64px;margin-top:44px}
+.more li{border-top:1px solid var(--border);padding:22px 0 26px}
+.more p{color:var(--text2);margin-top:4px;font-size:17px}
+.private{background:#1F1D1A;color:#F3F1EE;padding:96px 0}
+.private .three{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:52px}
+.private li{border-top:3px solid #FF7A45;padding-top:18px}
+.private li p,.private .note{color:#B5B0A8;margin-top:6px;font-size:17px}
+.private .note{margin-top:44px;max-width:44em}
+.end{text-align:center;padding:96px 0 84px}
+.end .tort{position:static!important;margin:0 auto 22px;width:190px;display:block}
+.end p{color:var(--text2);margin-top:16px}
+.end .pill{display:inline-block;margin-top:30px;background:var(--text);color:var(--bg);text-decoration:none}
+footer{border-top:1px solid var(--border);padding:28px 0 44px;font-size:15px;color:var(--text2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer nav{display:flex;gap:24px}
+
+/* The tortoise moves as it does in the app. */
+.tort g,.tort path{transform-box:view-box}
+.tort .happy{display:none}
+.done .tort .happy{display:inline}.done .tort .train{display:none}
+.tort .ring{stroke-dasharray:100 200;stroke-dashoffset:calc(100 - var(--fill,0));transition:stroke-dashoffset .5s}
+.tort .dot{opacity:0;transition:opacity .3s .3s}.done .tort .dot{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .tort .head{transform-origin:170px 148px;animation:nod .68s cubic-bezier(.45,0,.55,1) infinite alternate}
+  .tort .eye{transform-origin:219px 86px;animation:blink 4.2s infinite}
+  .tort .shell{animation:bob .68s cubic-bezier(.45,0,.55,1) infinite alternate}
+  .tort .arm{transform-origin:163px 150px;animation:lift .68s cubic-bezier(.45,0,.55,1) infinite alternate}
+  .done .tort .all{animation:hop .9s cubic-bezier(.23,1,.32,1) .15s 2}
+  .done .tort .shell{animation:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@keyframes nod{to{transform:translateY(-3px) rotate(3deg)}}
+@keyframes bob{to{transform:translateY(-2px)}}
+@keyframes lift{from{transform:rotate(6deg)}to{transform:rotate(-72deg)}}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96.5%{transform:scaleY(.1)}}
+@keyframes hop{0%,52%,100%{transform:translateY(0)}28%{transform:translateY(-16px)}72%{transform:translateY(-7px)}}
+
+@media (max-width:820px){
+  body{font-size:17px}
+  .hero-grid,.band .wrap{grid-template-columns:1fr;gap:48px}
+  .steps,.private .three,.more{grid-template-columns:1fr}
+  .steps{gap:56px}.steps .shot{margin:0 auto;max-width:250px}
+  .private .three{gap:30px}
+  .scene{--rx:50%;--ry:70%}
+  section.page,.private,.end{padding-top:72px;padding-bottom:72px}.band{padding:72px 0 150px}
+  .top nav a:first-child{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="scene sky hero" id="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="./"><svg role="img" aria-label="Journeys" xmlns="http://www.w3.org/2000/svg" viewBox="-270 40 1290 232"><g transform="translate(-280 28.4) scale(0.95)"><path d="M229.61 119.11A102 102 0 1 1 136.89 26.39A18 18 0 0 1 133.75 62.25A66 66 0 1 0 193.75 122.25A18 18 0 0 1 229.61 119.11Z" fill="currentColor"/><circle cx="187.4" cy="68.6" r="18" fill="#FF7A45"/></g><g fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path d="M30 100V220A30 30 0 0 1 0 250"/><path d="M78 150A50 50 0 1 0 178 150A50 50 0 1 0 78 150"/><path d="M226 100V150A50 50 0 0 0 326 150M326 100V200"/><path d="M374 200V100M374 150A50 50 0 0 1 424 100"/><path d="M464 200V100M464 150A50 50 0 0 1 564 150V200"/><path d="M614 150H712A50 50 0 1 0 697.36 185.36"/><path d="M760 100V150A50 50 0 0 0 860 150M860 100V220A30 30 0 0 1 830 250"/><path d="M986 116C976 100 904 96 904 126C904 154 988 146 988 176C988 208 914 206 902 186"/></g><circle cx="30" cy="62" r="14" fill="currentColor"/></svg></a>
+      <nav aria-label="Main"><a href="#how">How it works</a><a href="#features">Features</a><a href="privacy/">Privacy</a></nav>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1>Gym, meals and habits in one daily list</h1>
+        <p class="lead">Journeys takes every plan you follow and lays it out as one day: what to do now, what is next, and what is done.</p>
+        <div class="store"><a class="pill" href="#how">See how it works</a><strong>Coming soon on Google Play</strong></div>
+        <p class="hint" id="hint">Go on, tick the tasks. The tortoise is waiting.</p>
+      </div>
+      <div class="phone">
+        <div class="head">
+          <div class="day" id="day">Today</div>
+          <div class="count" id="count" role="status">2 of 5 done</div>
+          <svg class="tort" viewBox="0 0 260 200" aria-hidden="true"><g class="all">
+<path d="M34 150q-18 0 -22 12q14 6 26 0z" fill="#57B83A"/>
+<rect x="69" y="140" width="26" height="44" rx="11" fill="#57B83A"/><rect x="131" y="140" width="26" height="44" rx="11" fill="#57B83A"/><rect x="44" y="140" width="26" height="44" rx="11" fill="#7ED957"/>
+<rect class="happy" x="150" y="140" width="26" height="44" rx="11" fill="#7ED957"/>
+<g class="head"><g class="train"><path d="M168 148Q196 146 200 112" fill="none" stroke="#7ED957" stroke-width="26" stroke-linecap="round"/><circle cx="206" cy="92" r="32" fill="#7ED957"/><circle cx="199" cy="104" r="6.5" fill="#FF8A73" opacity=".85"/><path d="M215 102q6 6.6 12 0" fill="none" stroke="#1F1D1A" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M179 78q-13 -1 -21 6" fill="none" stroke="#F0A91B" stroke-width="6.5" stroke-linecap="round"/><path d="M179 79q-9 5 -13 15" fill="none" stroke="#FFD34D" stroke-width="6.5" stroke-linecap="round"/><path d="M177 78.5Q204 64 230.5 71.4" fill="none" stroke="#FFD34D" stroke-width="9.5"/>
+<g class="eye"><circle cx="219" cy="86" r="7.2" fill="#1F1D1A"/><circle cx="221.3" cy="83.4" r="2.2" fill="#fff"/></g></g>
+<g class="happy"><path d="M168 148Q196 146 200 98" fill="none" stroke="#7ED957" stroke-width="26" stroke-linecap="round"/><circle cx="206" cy="78" r="32" fill="#7ED957"/><circle cx="199" cy="90" r="6.5" fill="#FF8A73" opacity=".85"/><path d="M215 88q6 6.6 12 0" fill="none" stroke="#1F1D1A" stroke-width="3.6" stroke-linecap="round"/><path d="M209.9 75.9q9.1 -13 18.2 0" fill="none" stroke="#1F1D1A" stroke-width="5.2" stroke-linecap="round"/></g></g>
+<g class="shell"><path d="M30 150A76 84 0 0 1 182 150Z" fill="#FF5A1F"/><rect x="22" y="142" width="168" height="16" rx="8" fill="#D9400D"/><path d="M129.9 102.1A24 24 0 1 1 110.2 76.4" fill="none" stroke="#D9400D" stroke-width="11" stroke-linecap="round"/><path class="ring" pathLength="100" d="M129.9 102.1A24 24 0 1 1 110.2 76.4" fill="none" stroke="#FFF4E6" stroke-width="11" stroke-linecap="round"/><circle class="dot" cx="126" cy="80" r="6.5" fill="#FFD34D"/></g>
+<g class="arm train"><rect x="141" y="175" width="44" height="7" rx="3.5" fill="#1F1D1A"/><rect x="150" y="140" width="26" height="44" rx="11" fill="#7ED957"/><rect x="129" y="170" width="8" height="17" rx="3.5" fill="#F0A91B"/><rect x="136" y="166.5" width="9" height="24" rx="4" fill="#FFD34D"/><rect x="181" y="166.5" width="9" height="24" rx="4" fill="#FFD34D"/><rect x="189" y="170" width="8" height="17" rx="3.5" fill="#F0A91B"/></g>
+</g></svg>
+        </div>
+        <ul id="tasks">
+          <li><label><input type="checkbox" checked style="--c:#7C3AED"><span><b>Breakfast</b><small>Oats, milk and two eggs</small></span></label></li>
+          <li><label><input type="checkbox" checked style="--c:#2563EB"><span><b>Bench press</b><small>3 × 6–8 · rest 60–90 s</small></span></label></li>
+          <li><label><input type="checkbox" style="--c:#2563EB"><span><b>Lat pulldown</b><small>3 × 8–10 · rest 60–90 s</small></span></label></li>
+          <li><label><input type="checkbox" style="--c:#7C3AED"><span><b>Water</b><small>Target 3.5 L</small></span></label></li>
+          <li><label><input type="checkbox" style="--c:#0F766E"><span><b>Evening walk</b><small>30 min, easy pace</small></span></label></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="hill"></div>
+</header>
+
+<main>
+<section class="page" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><div><h3><span class="n">1.</span> Bring a plan</h3><p>Copy a ready prompt into Claude or any AI and paste the plan back. Or pick a template, or write your own.</p></div><div class="shot full"><img src="img/start.jpg" alt="The start screen: build a plan with AI, choose a template, or start from scratch" loading="lazy"></div></li>
+    <li><div><h3><span class="n">2.</span> Follow today</h3><p>Everything is in time order, with a line for now. Tick a task, or log sets, weight, meals, water and steps.</p></div><div class="shot"><img src="img/today.jpg" alt="The Today screen with meals and workouts in time order" loading="lazy"></div></li>
+    <li><div><h3><span class="n">3.</span> Finish the day</h3><p>Tick the last task and the tortoise celebrates with you. Then you see what tomorrow looks like.</p></div><div class="shot"><img src="img/done.jpg" alt="The day complete screen with the tortoise celebrating" loading="lazy"></div></li>
+  </ol>
+</div></section>
+
+<section class="scene night band" id="features"><div class="wrap">
+  <div>
+    <h2>See how it is going</h2>
+    <p class="lead">One bad day does not hide ten good ones.</p>
+    <ul>
+      <li>A calendar that shows each day as done, partly done or missed</li>
+      <li>Streaks, perfect days and badges for each journey</li>
+      <li>Missed ticking last night? Fix yesterday from Today</li>
+    </ul>
+  </div>
+  <div class="pair"><div class="shot"><img src="img/calendar.jpg" alt="The Calendar screen for December" loading="lazy"></div><div class="shot"><img src="img/progress.jpg" alt="Progress of a gym journey with streaks and badges" loading="lazy"></div></div>
+</div><div class="hill"></div></section>
+
+<section class="page"><div class="wrap">
+  <h2>The rest of it</h2>
+  <ul class="more">
+    <li><h3>Reminders that help</h3><p>One at the start of each part of the day, with "Mark all done" and "Snooze" on the notification.</p></li>
+    <li><h3>A home screen widget</h3><p>Today's tasks and how many are done, without opening the app.</p></li>
+    <li><h3>Your own rhythm</h3><p>Plan by time of day or at an exact time. Repeat daily, on chosen weekdays, or every few days.</p></li>
+    <li><h3>Memory lane</h3><p>Photos with the date on them, kept with the journey they belong to.</p></li>
+    <li><h3>Plans that can change</h3><p>Share your history with an AI you use, ask for changes, and review each one before it is applied.</p></li>
+    <li><h3>Bring your history</h3><p>Moving from another app, a spreadsheet or notes? Import your routine and what you logged.</p></li>
+  </ul>
+</div></section>
+
+<section class="scene field band" style="--hill:#1F1D1A"><div class="wrap">
+  <div>
+    <h2>Many routines, one app</h2>
+    <p class="lead">Gym, eating and running each keep their own plan and history. Today puts them together.</p>
+    <ul>
+      <li>Templates for gym, eating, running and walking</li>
+      <li>Charts of your weight, steps and best lifts</li>
+      <li>A short check-in each week</li>
+    </ul>
+  </div>
+  <div class="pair"><div class="shot"><img src="img/journeys.jpg" alt="The Journeys screen with gym, eating and running" loading="lazy"></div><div class="shot"><img src="img/trends.jpg" alt="Charts of steps and best lifts" loading="lazy"></div></div>
+</div><div class="hill"></div></section>
+
+<section class="private"><div class="wrap">
+  <h2>Your data stays on your phone</h2>
+  <ul class="three">
+    <li><h3>No account</h3><p>Open it and start. Nothing to sign up for.</p></li>
+    <li><h3>No ads</h3><p>No tracking and no analytics either.</p></li>
+    <li><h3>No internet</h3><p>The app does not even ask for the permission.</p></li>
+  </ul>
+  <p class="note">Export everything to a file when you want a copy. If your phone backs up apps to your Google account, Journeys is part of that backup, and you can turn it off. <a href="privacy/">Read the privacy policy</a></p>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <svg class="tort" viewBox="0 0 260 200" aria-hidden="true"><g class="all">
+<path d="M34 150q-18 0 -22 12q14 6 26 0z" fill="#57B83A"/>
+<rect x="69" y="140" width="26" height="44" rx="11" fill="#57B83A"/><rect x="131" y="140" width="26" height="44" rx="11" fill="#57B83A"/><rect x="44" y="140" width="26" height="44" rx="11" fill="#7ED957"/>
+<rect class="happy" x="150" y="140" width="26" height="44" rx="11" fill="#7ED957"/>
+<g class="head"><g class="train"><path d="M168 148Q196 146 200 112" fill="none" stroke="#7ED957" stroke-width="26" stroke-linecap="round"/><circle cx="206" cy="92" r="32" fill="#7ED957"/><circle cx="199" cy="104" r="6.5" fill="#FF8A73" opacity=".85"/><path d="M215 102q6 6.6 12 0" fill="none" stroke="#1F1D1A" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M179 78q-13 -1 -21 6" fill="none" stroke="#F0A91B" stroke-width="6.5" stroke-linecap="round"/><path d="M179 79q-9 5 -13 15" fill="none" stroke="#FFD34D" stroke-width="6.5" stroke-linecap="round"/><path d="M177 78.5Q204 64 230.5 71.4" fill="none" stroke="#FFD34D" stroke-width="9.5"/>
+<g class="eye"><circle cx="219" cy="86" r="7.2" fill="#1F1D1A"/><circle cx="221.3" cy="83.4" r="2.2" fill="#fff"/></g></g>
+<g class="happy"><path d="M168 148Q196 146 200 98" fill="none" stroke="#7ED957" stroke-width="26" stroke-linecap="round"/><circle cx="206" cy="78" r="32" fill="#7ED957"/><circle cx="199" cy="90" r="6.5" fill="#FF8A73" opacity=".85"/><path d="M215 88q6 6.6 12 0" fill="none" stroke="#1F1D1A" stroke-width="3.6" stroke-linecap="round"/><path d="M209.9 75.9q9.1 -13 18.2 0" fill="none" stroke="#1F1D1A" stroke-width="5.2" stroke-linecap="round"/></g></g>
+<g class="shell"><path d="M30 150A76 84 0 0 1 182 150Z" fill="#FF5A1F"/><rect x="22" y="142" width="168" height="16" rx="8" fill="#D9400D"/><path d="M129.9 102.1A24 24 0 1 1 110.2 76.4" fill="none" stroke="#D9400D" stroke-width="11" stroke-linecap="round"/><path class="ring" pathLength="100" d="M129.9 102.1A24 24 0 1 1 110.2 76.4" fill="none" stroke="#FFF4E6" stroke-width="11" stroke-linecap="round"/><circle class="dot" cx="126" cy="80" r="6.5" fill="#FFD34D"/></g>
+<g class="arm train"><rect x="141" y="175" width="44" height="7" rx="3.5" fill="#1F1D1A"/><rect x="150" y="140" width="26" height="44" rx="11" fill="#7ED957"/><rect x="129" y="170" width="8" height="17" rx="3.5" fill="#F0A91B"/><rect x="136" y="166.5" width="9" height="24" rx="4" fill="#FFD34D"/><rect x="181" y="166.5" width="9" height="24" rx="4" fill="#FFD34D"/><rect x="189" y="170" width="8" height="17" rx="3.5" fill="#F0A91B"/></g>
+</g></svg>
+  <h2>Small steps, every day</h2>
+  <p>Journeys is coming to Android soon. Want to try it before then?</p>
+  <a class="pill" href="mailto:suhaanbhandary1@gmail.com?subject=Testing%20Journeys">Email me to test it early</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Made by Suhaan Bhandary. The plans in Journeys are examples, not medical or training advice.</span>
+  <nav aria-label="Footer"><a href="privacy/">Privacy</a><a href="mailto:suhaanbhandary1@gmail.com">Contact</a></nav>
+</div></footer>
+
+<script>
+(function () {
+  var hero = document.getElementById('hero'), day = document.getElementById('day'), count = document.getElementById('count');
+  var boxes = [].slice.call(document.querySelectorAll('#tasks input'));
+  function draw() {
+    var n = boxes.filter(function (b) { return b.checked; }).length, all = n === boxes.length;
+    hero.classList.toggle('sky', !all); hero.classList.toggle('sun', all); hero.classList.toggle('done', all);
+    hero.style.setProperty('--fill', n / boxes.length * 100);
+    day.textContent = all ? 'Day complete' : 'Today';
+    document.getElementById('hint').textContent = all ? 'That is the whole idea. Same again tomorrow.' : 'Go on, tick the tasks. The tortoise is waiting.';
+    count.textContent = n + ' of ' + boxes.length + ' done';
+  }
+  boxes.forEach(function (b) { b.addEventListener('change', draw); });
+  draw();
+})();
+</script>
+</body>
+</html>
